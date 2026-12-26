@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="utf-8">
 <title>Chrono Engine: Windows game engine with ray tracing and C#</title>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<meta name="claude:search" content="Product website for Chrono Engine, a Windows game engine with ray tracing, physics, a Unity-style editor and C# scripting. Shows real engine screenshots, features, lighting modes with frame times, games, 18 starter plugins with filters, code examples, requirements and a demo download. Dark charcoal page with a teal accent.">
+<meta name="claude:search" content="Product website for Chrono Engine, a Windows game engine with ray tracing, physics, a Unity-style editor and C# scripting. Shows real engine screenshots, features, lighting modes with frame times, games, 18 starter plugins with filters, code examples, requirements and a free Windows download. Dark charcoal page with a teal accent.">
 <meta name="description" content="Chrono Engine is a Windows game engine with real-time ray tracing, physics, a Unity-style editor, C# scripting and 18 free plugins.">
 <meta property="og:type" content="website"><meta property="og:title" content="Chrono Engine"><meta property="og:description" content="A Windows game engine with real-time ray tracing, physics and C# scripting.">
 <meta property="og:url" content="https://lilluke665.github.io/chrono-engine/"><meta property="og:image" content="https://lilluke665.github.io/chrono-engine/img/orb-plus.webp"><link rel="canonical" href="https://lilluke665.github.io/chrono-engine/">
@@ -50,7 +50,7 @@ p{margin:0;max-width:64ch}a{color:inherit}img{display:block;width:100%;height:au
 </style>
 <main><section class="hero" id="home"><img src="img/orb-plus.webp" width="1280" height="720" alt="Orb Island Plus at dusk: lit street lamps around a fountain, a market stall and pine hills, rendered in Chrono Engine" fetchpriority="high">
 <div class="wrap"><h1>Build worlds that look real</h1><p>Chrono Engine is a Windows game engine with real-time ray tracing, physics for almost everything, an editor that feels familiar and scripts in C#.</p>
-<div class="row"><a class="btn main" href="#download">Download the demo</a><a class="btn" href="#features">See what it can do</a></div><small>Orb Island Plus, running in Chrono Engine</small></div></section>
+<div class="row"><a class="btn main" href="#download">Download for Windows</a><a class="btn" href="#features">See what it can do</a></div><small>Orb Island Plus, running in Chrono Engine</small></div></section>
 
 <style>
 .mosaic{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;margin-top:44px}
@@ -83,7 +83,7 @@ p{margin:0;max-width:64ch}a{color:inherit}img{display:block;width:100%;height:au
 .games img{border-radius:12px;aspect-ratio:16/9}.games .first img{aspect-ratio:21/9}.games h3{margin-top:14px}.games p{font-size:16px;margin-top:4px}
 @media(max-width:760px){.games{grid-template-columns:minmax(0,1fr)}.games .first img{aspect-ratio:16/9}}
 </style>
-<section id="games"><div class="wrap"><h2>Games made with it</h2><p class="lead">These come with the engine. Open one, play it, then take it apart.</p>
+<section id="games"><div class="wrap"><h2>Games made with it</h2><p class="lead">Example games built in Chrono Engine, from a body camera shooter to an online party game.</p>
 <div class="games"><article class="first"><img src="img/breach.webp" width="1280" height="720" loading="lazy" alt="First-person body camera view in a dark hallway with a flashlight and a figure in the doorway"><h3>Chrono Breach</h3><p>A tense first-person shooter seen through a body camera. Three missions, and enemies that look, listen and take cover.</p></article>
 <article><img src="img/orb-island.webp" width="1600" height="900" loading="lazy" alt="Stone plaza with a fountain and lamps"><h3>Chrono Showcase</h3><p>A gallery with one room per feature, plus the small game Orb Island.</p></article>
 <article><img src="img/sandbox.webp" width="1280" height="720" loading="lazy" alt="Structures and lights standing in bright water"><h3>Chrono Sandbox</h3><p>Build, weld and blow things up, and change the rules while you play.</p></article>
@@ -119,13 +119,14 @@ pre{margin:0;padding:22px;overflow-x:auto;font:15px/1.65 "Cascadia Code",Consola
 
 <style>
 #download{background:var(--teal);color:#0a1012}#download h2,#download h3{color:#0a1012}.dl{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;margin-top:36px}.dl article{background:var(--page);color:var(--text);border-radius:12px;padding:clamp(22px,3vw,36px);display:flex;flex-direction:column;align-items:flex-start}.dl h3{color:var(--bright)!important;font-size:26px}.dl p{margin:8px 0 18px}
-.dl dl{width:100%;margin:0 0 24px}.dl dl div{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-top:1px solid var(--raised)}dt{color:var(--quiet)}dd{margin:0;text-align:right;color:var(--bright)}.dl .btn,.dl .soon{margin-top:auto}.soon{color:var(--teal);font-weight:600;min-height:48px;display:flex;align-items:center}#msg{min-height:1.6em;margin-top:8px;font-size:15px}
+.dl dl{width:100%;margin:0 0 24px}.dl dl div{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-top:1px solid var(--raised)}dt{color:var(--quiet)}dd{margin:0;text-align:right;color:var(--bright)}.dl .btn,.dl .soon{margin-top:auto}.soon{color:var(--teal);font-weight:600;min-height:48px;display:flex;align-items:center}.dl #msg{margin:10px 0 0;font-size:15px;color:var(--quiet)}.how{margin:22px 0 0;padding:18px 0 0 22px;border-top:1px solid var(--raised);width:100%}.how li{padding:3px 0}
 #download :focus-visible{outline-color:#fff}@media(max-width:760px){.dl{grid-template-columns:minmax(0,1fr)}}
 footer .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:6px 22px;padding-block:34px}footer a:not(.logo){text-decoration:none;min-height:44px;display:inline-flex;align-items:center}footer a:hover{color:var(--bright)}footer p{width:100%;font-size:15px;color:var(--quiet)}
 </style>
-<section id="download"><div class="wrap"><h2>Download</h2><div class="dl">
-<article><h3>Light Lab demo</h3><p>Throw glass and metal balls around a path-traced room and change the light. A small browser demo made for this site, separate from the engine.</p><dl><div><dt>Size</dt><dd>18 KB</dd></div><div><dt>Runs on</dt><dd>Any browser with WebGL 2</dd></div><div><dt>To start</dt><dd>Open the file</dd></div></dl><a class="btn main" id="get" href="ChronoEngine-Light-Lab.html" download>Download Light Lab</a><output id="msg"></output></article>
-<article><h3>Chrono Engine 0.1</h3><p>The full engine with its editor, 18 plugins and example games.</p><dl><div><dt>System</dt><dd>Windows, 64-bit</dd></div><div><dt>Graphics</dt><dd>Vulkan. Ray tracing card for Realtime mode</dd></div><div><dt>For C# scripts</dt><dd>.NET SDK</dd></div></dl><span class="soon">Download coming soon</span></article>
+<section id="download"><div class="wrap"><h2>Download Chrono Engine</h2><div class="dl">
+<article><h3 id="ver">Chrono Engine 0.1</h3><p>The editor, all four lighting modes and 18 plugins. Free, and the games you make are yours.</p><a class="btn main" id="get" href="https://github.com/lilluke665/chrono-engine/releases/latest/download/ChronoEngine-Windows.zip">Download for Windows</a><p id="msg" role="status">Zip file, about 55 MB</p>
+<ol class="how"><li>Unzip the whole folder.</li><li>Open ChronoEngine.exe and keep it next to the other files.</li><li>Pick New project, then get a player or a car from the Plugins tab.</li></ol></article>
+<article><h3>What you need</h3><dl><div><dt>System</dt><dd>Windows 10 or 11, 64-bit</dd></div><div><dt>Graphics</dt><dd>A card with Vulkan support</dd></div><div><dt>For Realtime and Ray Tracing</dt><dd>A card with ray tracing</dd></div><div><dt>For C# scripts</dt><dd>.NET 8 SDK</dd></div></dl><p>This is an early version, so save often. It isn’t code-signed yet, and Windows may say the publisher is unknown.</p></article>
 </div></div></section></main>
 <footer><div class="wrap"><a class="logo" href="#home"><svg aria-hidden="true"><use href="#mark"/></svg>Chrono Engine</a><a href="#features">Features</a><a href="#games">Games</a><a href="#plugins">Plugins</a><a href="#scripting">Scripting</a><a href="#download">Download</a><p>Unity is a trademark of Unity Technologies. Chrono Engine is not affiliated with it.</p></div></footer>
 
@@ -167,13 +168,10 @@ const paint = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/(\/\/
 const tab = n => { $('tabs').innerHTML = Object.keys(code).map(k => `<button role="tab" aria-selected="${k === n}">${k}</button>`).join(''); $('code').innerHTML = paint(code[n]); };
 $('tabs').onclick = e => { const b = e.target.closest('button'); if (b) { tab(b.textContent); $('tabs').querySelector('[aria-selected=true]').focus(); } }; tab('Lift.cs');
 
-// Plain link on a normal host, the viewer's save dialog on claude.ai
-const FILE = 'ChronoEngine-Light-Lab.html', msg = $('msg');
-if (window.claude?.use) {
-  const saver = window.claude.use('downloads'); let text = null; fetch(FILE).then(r => r.ok ? r.text() : null).then(x => text = x).catch(() => {});
-  $('get').onclick = async e => { e.preventDefault(); msg.textContent = 'Getting the file ready…';
-    try { const d = await saver; if (!d || !text) { msg.textContent = 'This view can’t save files. Open the page signed in to Claude on a computer.'; return; }
-      await d.save({ filename: FILE, data: text }); msg.textContent = 'Saved. Open the file to start.';
-    } catch (x) { msg.textContent = x?.code === 'declined' ? 'Download cancelled.' : 'The download didn’t start. Try again in a moment.'; } };
-}
+// Shows the newest release from GitHub; without an answer the plain link still works
+fetch('https://api.github.com/repos/lilluke665/chrono-engine/releases/latest').then(async r => {
+  if (r.status === 404) { $('get').removeAttribute('href'); $('get').textContent = 'Download opens very soon'; $('msg').textContent = 'The first version is being uploaded.'; return; }
+  const d = await r.json(), f = d.assets?.find(a => a.name === 'ChronoEngine-Windows.zip'); if (!f) return;
+  $('ver').textContent = 'Chrono Engine ' + String(d.tag_name).replace(/^v/, ''); $('msg').textContent = `Zip file, ${Math.round(f.size / 1e6)} MB`;
+}).catch(() => {});
 }</script></body></html>
