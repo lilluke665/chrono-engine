@@ -170,8 +170,10 @@ $('tabs').onclick = e => { const b = e.target.closest('button'); if (b) { tab(b.
 
 // Shows the newest release from GitHub; without an answer the plain link still works
 fetch('https://api.github.com/repos/lilluke665/chrono-engine/releases/latest').then(async r => {
-  if (r.status === 404) { $('get').removeAttribute('href'); $('get').textContent = 'Download opens very soon'; $('msg').textContent = 'The first version is being uploaded.'; return; }
-  const d = await r.json(), f = d.assets?.find(a => a.name === 'ChronoEngine-Windows.zip'); if (!f) return;
-  $('ver').textContent = 'Chrono Engine ' + String(d.tag_name).replace(/^v/, ''); $('msg').textContent = `Zip file, ${Math.round(f.size / 1e6)} MB`;
+  if (!r.ok && r.status !== 404) return;
+  const d = await r.json(), f = d.assets?.find(a => /^ChronoEngine-Windows.*\.zip$/.test(a.name));
+  if (!f) { $('get').removeAttribute('href'); $('get').textContent = 'Download opens very soon'; $('msg').textContent = 'The first version is being uploaded.'; return; }
+
+  $('get').href = f.browser_download_url; $('ver').textContent = 'Chrono Engine ' + String(d.tag_name).replace(/^v/, ''); $('msg').textContent = `Zip file, ${Math.round(f.size / 1e6)} MB`;
 }).catch(() => {});
 }</script></body></html>
